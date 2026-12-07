@@ -4,6 +4,12 @@
 
 Website: **[tokrl.com](https://tokrl.com)**
 
+## About
+
+This is my lab. I’m an AI systems engineer, and TOKR Laboratory is where I experiment: I try out new technologies, especially around AI and AI agents, and see what holds up in real use.
+
+Some experiments stay experiments. Others grow into the apps and developer tools below.
+
 ## Released
 
 | App | What it does |
