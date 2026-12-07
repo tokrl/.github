@@ -4,6 +4,12 @@
 
 Website: **[tokrl.com](https://tokrl.com)**
 
+## About
+
+Everything here is AI systems engineering. The lab is a place to experiment: to try new technologies, especially around AI and AI agents, and see what holds up in real use.
+
+Some experiments stay experiments. Others grow into the apps and developer tools below.
+
 ## Released
 
 | App | What it does |
