@@ -1,6 +1,6 @@
 # TOKR Laboratory
 
-**Tech-Oriented Knowledge Reactor Laboratory** builds small, focused apps and developer tools.
+**TOKR Laboratory** makes small, focused apps for Mac and iPhone, and tools for developers.
 
 Website: **[tokrl.com](https://tokrl.com)**
 
