@@ -2,9 +2,9 @@
 
 **Tech-Oriented Knowledge Reactor Laboratory** builds small, focused apps and developer tools.
 
-[tokrl.com](https://tokrl.com)
+Website: **[tokrl.com](https://tokrl.com)**
 
-## Apps
+## Released
 
 | App | What it does |
 | --- | --- |
@@ -21,11 +21,3 @@
 | [ArtBranch](https://tokrl.com/apps/artbranch/) | A local-first browser for your artwork, with version history built in. |
 | [Argute](https://tokrl.com/apps/argute/) | A native Mac workspace for writing, organizing and previewing content for modern websites. |
 | [Heapad](https://tokrl.com/apps/heapad/) | One versioned place for a broad piece of work, its notes, tasks and sources, with an API and CLI for coding agents. |
-
-## Open source
-
-- [Hokusai](https://github.com/ivantokar/hokusai): high-performance Swift image processing powered by libvips, with a CLI.
-- [Prompt](https://github.com/ivantokar/prompt): a Swift library for interactive command-line interfaces.
-- [SwiftStencilKit](https://github.com/ivantokar/swift-stencil-kit): case conversion and text filters for the Stencil templating engine.
-- [xmap.nvim](https://github.com/ivantokar/xmap.nvim): a fast minimap panel for Neovim.
-- [Mage](https://github.com/ivantokar/mage): a DDD scaffolding CLI for Vapor projects (in development).
