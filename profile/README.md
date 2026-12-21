@@ -24,13 +24,12 @@ Every app is its own repository. What they share lives in a few libraries and on
 
 ```mermaid
 flowchart LR
-    kit["TokrlKit<br/>shared Swift package"] --> apps["Mac and iPhone apps"]
+    kit["TokrlKit<br/>shared Swift package"] --> apps["Apps"]
     retally["Retally<br/>LLM recovery"] -.-> apps
-    ci["TokrlCI<br/>checks and releases"] --> apps
-    apps --> stores["App Store, Google Play,<br/>direct download"]
+    apps --> ci["TokrlCI<br/>checks and releases"]
+    ci --> stores["App Store, Google Play,<br/>direct download"]
     ci --> status["local/check status<br/>on every commit"]
-    web["tokrl.com<br/>site, API, admin"] --> apps
-    stores --> web
+    ci --> web["tokrl.com<br/>pages, release notes, appcast"]
 ```
 
 ### Shared libraries
@@ -65,4 +64,4 @@ A TypeScript monorepo (pnpm and Turborepo) that owns everything public.
 
 ### Distribution
 
-Mac apps ship through the Mac App Store and, where it makes sense, as notarized direct downloads that update with Sparkle. iPhone and Apple Watch apps ship through the App Store, and Android through Google Play. Apps are local-first: no account or server unless a feature needs one, and no analytics.
+Mac apps ship through the Mac App Store and, where it makes sense, as notarized direct downloads that update with Sparkle. iPhone and Apple Watch apps ship through the App Store, and Android through Google Play.
